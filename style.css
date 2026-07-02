@@ -1,0 +1,358 @@
+/* Color variables and reusable design tokens */
+:root {
+  --yellow: #f4ed28;
+  --green: #20a891;
+  --green-dark: #22a791;
+  --white: #ffffff;
+  --cream: #fff8e1;
+  --text: #1f2937;
+  --shadow: 0 12px 30px rgba(31, 93, 35, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Global page styling and base typography */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text);
+  background: linear-gradient(135deg, var(--cream) 0%, var(--white) 100%);
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Header and navigation styling */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  background: var(--white);
+  box-shadow: var(--shadow);
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--green-dark);
+  text-decoration: none;
+}
+
+.brand img {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+}
+
+.eyebrow {
+  margin: 0;
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--green);
+}
+
+.brand h1 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.55rem;
+}
+
+.site-nav a,
+.drop-trigger {
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 600;
+}
+
+.site-nav a:hover,
+.drop-trigger:hover {
+  color: var(--green);
+}
+
+.nav-cta {
+  background: var(--green);
+  color: var(--white) !important;
+  padding: 0.6rem 1rem;
+  border-radius: 999px;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 2rem;
+  left: 0;
+  display: none;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 0.75rem;
+  min-width: 260px;
+  background: var(--white);
+  border-radius: 0.75rem;
+  box-shadow: var(--shadow);
+}
+
+.dropdown:hover .dropdown-menu,
+.dropdown.open .dropdown-menu {
+  display: flex;
+}
+
+.menu-toggle {
+  display: none;
+  border: 0;
+  background: var(--yellow);
+  color: var(--green-dark);
+  font-size: 1.25rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.5rem;
+}
+
+/* Main landing layout */
+main {
+  padding: 2rem 1.5rem 4rem;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 1.5rem;
+  padding: 2rem;
+  background: linear-gradient(120deg, var(--green) 0%, var(--green-dark) 100%);
+  color: var(--white);
+  border-radius: 1.5rem;
+  box-shadow: var(--shadow);
+}
+
+.hero h2 {
+  font-size: clamp(1.7rem, 3vw, 2.6rem);
+  margin: 0.35rem 0 0.75rem;
+}
+
+.hero-copy p {
+  max-width: 680px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.8rem 1.1rem;
+  border-radius: 999px;
+  border: 0;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: var(--yellow);
+  color: var(--green-dark);
+}
+
+.btn-secondary {
+  background: var(--white);
+  color: var(--green-dark);
+}
+
+.hero-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 1rem;
+  padding: 1.25rem;
+}
+
+.hero-card ul {
+  margin: 0;
+  padding-left: 1rem;
+}
+
+/* Grid layout for overview and service cards */
+.content-grid,
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+.info-card,
+.service-card {
+  background: var(--white);
+  padding: 1.25rem;
+  border-radius: 1rem;
+  box-shadow: var(--shadow);
+}
+
+.info-card h3,
+.service-card h3,
+.contact-copy h3 {
+  color: var(--green-dark);
+  margin-top: 0;
+}
+
+.contact-section {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 1rem;
+  margin-top: 1.25rem;
+  align-items: start;
+}
+
+.contact-copy {
+  background: var(--cream);
+  padding: 1.5rem;
+  border-radius: 1rem;
+}
+
+.contact-form {
+  display: grid;
+  gap: 0.8rem;
+  background: var(--white);
+  padding: 1.25rem;
+  border-radius: 1rem;
+  box-shadow: var(--shadow);
+}
+
+.contact-form label {
+  display: grid;
+  gap: 0.35rem;
+  font-weight: 600;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 0.8rem;
+  border: 1px solid #d4d4d4;
+  border-radius: 0.65rem;
+  font: inherit;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: 2px solid var(--yellow);
+  border-color: var(--yellow);
+}
+
+.form-status {
+  min-height: 1.2rem;
+  margin: 0;
+  color: var(--green);
+  font-weight: 700;
+}
+
+.site-footer {
+  text-align: center;
+  padding: 1rem 1.5rem 3rem;
+  color: var(--green-dark);
+}
+
+.back-to-top {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  border: 0;
+  background: var(--green);
+  color: var(--white);
+  font-size: 1.2rem;
+  padding: 0.8rem 0.95rem;
+  border-radius: 999px;
+  box-shadow: var(--shadow);
+  display: none;
+  cursor: pointer;
+}
+
+.back-to-top.visible {
+  display: inline-block;
+}
+
+/* Responsive behavior for tablet and mobile layouts */
+/* Tablet-friendly adjustments */
+@media (max-width: 900px) {
+  .hero,
+  .contact-section {
+    grid-template-columns: 1fr;
+  }
+
+  .content-grid,
+  .service-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Mobile-friendly adjustments */
+@media (max-width: 700px) {
+  .site-header {
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+
+  .menu-toggle {
+    display: inline-block;
+    margin-left: auto;
+  }
+
+  .site-nav {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-top: 0.5rem;
+  }
+
+  .site-nav.open {
+    display: flex;
+  }
+
+  .dropdown-menu {
+    position: static;
+    display: none;
+    box-shadow: none;
+    padding-left: 1rem;
+  }
+
+  .dropdown.open .dropdown-menu {
+    display: flex;
+  }
+
+  .content-grid,
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  main {
+    padding: 1rem 1rem 3rem;
+  }
+
+  .hero {
+    padding: 1.25rem;
+  }
+}

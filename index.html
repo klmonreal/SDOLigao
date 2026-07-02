@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DepEd Ligao Finance Hub</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Main header with navigation -->
+    <header class="site-header" id="home">
+      <a class="brand" href="#home" aria-label="Go to homepage">
+        <img src="SDO_Deped_Ligao_Seal.png" alt="DepEd Division of Ligao City" />
+        <div>
+          <p class="eyebrow">DepEd Division of Ligao City</p>
+          <h1>Financial Management Portal</h1>
+        </div>
+      </a>
+
+      <!-- Mobile menu trigger for smaller screens -->
+      <button class="menu-toggle" aria-expanded="false" aria-label="Toggle navigation">
+        ☰
+      </button>
+
+      <!-- Primary navigation links that jump to page sections -->
+      <nav class="site-nav" id="site-nav">
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <div class="dropdown">
+          <a href="#services" class="drop" onclick="">Features/Services ▾</a>
+          <div class="dropdown-menu">
+            <a href="#liquidations">Liquidations and School-MOOE Tracking</a>
+            <a href="#procurement">Procurement Management</a>
+            <a href="#remittance">Remittance and Payroll Viewing</a>
+          </div>
+        </div>
+        <a href="#mooe">MOOE Funds Monitoring</a>
+        <div class="dropdown">
+          <a href="#circulars" class="drop-trigger">Deadlines and Advisories▾</a>
+          <div class="dropdown-menu">
+            <a href="#upcoming">Upcoming Submission Deadlines</a>
+            <a href="#memo">DepEd Memoranda</a>
+            <a href="#issuances">Finance Issuances/Memoranda</a>
+            <a href="#advisories">COA Circulars and Advisories</a>
+          </div>
+        </div>
+        <div class="dropdown">
+          <a href="#dowloads" class="drop-trigger">Downloads ▾</a>
+          <div class="dropdown-menu">
+            <a href="#templates">Liquidations Forms and Templates</a>
+            <a href="#checklist">Checklists</a>
+          </div>
+        </div>
+        <a href="#faqs">FAQs</a>
+        <a href="#contact">Contact Us</a>
+        <a class="nav-cta" href="login.html">Login</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Section with the main headline and supporting overview -->
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Clear Budgets, Strong Partnerships</p>
+          <h2> Elevating School Accountability</h2>
+          <p>
+            Manage and be informed of the budget, procurement, and payroll or remittances.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="login.html">Login</a>
+            <a class="btn btn-secondary" href="login.html">Access FMS Portal</a>
+          </div>
+        </div>
+
+        <div class="hero-card" aria-label="Portal highlights">
+          <h3>The portal supports</h3>
+          <ul>
+            <li>Liquidations and School-Maintenance and Other Operating Expenses (MOOE) Management</li>
+            <li>Digitalized Procurement and Tracking</li>
+            <li>Status updates on remittance and payroll</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- <section class="slider">
+        <div class="slider-container">
+          <div class="slider-track">
+            <div class="slide">
+              <img src="mooe.png" alt="MOOE Management" />
+              <img src="procurement.png" alt="Procurement Tracking" />
+              <img src="payroll.png" alt="Payroll" />
+            </div>
+          </div>
+        </div>
+      </section> -->
+
+      <!-- Three-column content -->
+      <section class="content-grid" aria-label="Landing page overview">
+        <article class="info-card" id="about">
+          <h3>About Us</h3>
+          <p>
+            DepEd Ligao City Division digitalizes accountability management through a responsive
+            financial system that supports the school head, personnel, and important stakeholders.
+          </p>
+        </article>
+
+        <article class="info-card" id="services">
+          <h3>Features/Services</h3>
+          <p>
+            From budget allocation to procurement management, the portal delivers a
+            view of financial operations.
+          </p>
+        </article>
+
+        <article class="info-card" id="faqs">
+          <h3>Frequently Asked Questions (FAQs)</h3>
+          <p>
+            Find answers to common questions.
+          </p>
+           <article class="service-card"aria-label="Frequently Asked Questions">
+          <h3>When should a cash advance be liquidated?</h3>
+            <p>Cash advances shall be liquidated within the period prescribed under the applicable COA rules, 
+            depending on the type of cash advance. Failure to liquidate within the prescribed period may result
+            in the withholding of additional cash advances and other sanctions.</p>
+            <h6>References: COA Circular No. 97-002 (Rules and Regulations on Cash Advances)<br>
+            PD No. 1445 (Government Auditing Code), Section 89<br><br>
+            </h6>
+            <h3>Whose name should appear on the Official Receipt or Sales Invoice</h3>
+            <p>The Official Receipt or Sales Invoice should generally be issued under the name of the school or
+            the implementing government agency, not in the personal name of the employee, unless specifically
+            justified under applicable rules.</p>
+            <h6>References: Government Accounting Manual<br>
+            BIR Invoicing Regulations<br>
+            COA Circular No. 2012-001<br><br>
+            </h6>
+        </article>
+        </article>
+      </section>
+
+      <!-- Feature/Service highlights -->
+      <section class="service-grid" aria-label="Service highlights">
+        <article class="service-card" id="liquidations" onclick="window.location.href='login.html'">
+          <h3>Liquidations and School-MOOE Tracking</h3>
+          <p>Accomplish related MOOE checklist.</p>
+        </article>
+        <article class="service-card" id="procurement" onclick="window.location.href='login.html'">
+          <h3>Procurement Management</h3>
+          <p>Digitalized procurement records (PPMP, APP, ABC, etc.) and track procurement status.</p>
+        </article>
+        <article class="service-card" id="remittance" onclick="window.location.href='login.html'">
+          <h3>Remittance and Payroll</h3>
+          <p>View payroll and remittance activities.</p>
+        </article>
+      </section>
+<!--
+      <section class="service-grid" aria-label="MOOE Funds Monitoring">
+        <table>
+            <tr>
+                <td>
+                    Total Allocation
+                </td>
+                <td>
+                    Amount Downloaded
+                </td>
+                <td>
+                    Downloading Rate
+                </td>
+                <td>
+                    Liquidated Amount
+                </td>
+                <td>
+                    Liquidation Rate
+                </td>
+                <td>
+                    Unliquidated Balance
+                </td>
+            </tr>
+        </table>
+      </section> -->
+
+      <!-- Contact section with a validated form -->
+      <section class="contact-section" id="contact">
+        <div class="contact-copy">
+          <h3>Contact Us</h3>
+          <p>Your concerns or feedback are welcome.</p>
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <label>
+            Name
+            <input type="text" name="name" id="name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" id="email" required />
+          </label>
+          <label>
+            Subject
+            <input type="text" name="subject" id="subject" required />
+          </label>
+          <label>
+            Message
+            <textarea name="message" id="message" rows="5" required></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary">Submit</button>
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <p>© 2026 DepEd Ligao City Division</p>
+    </footer>
+
+    <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">Back to Top</button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
